@@ -1,0 +1,6 @@
+﻿backup: RDP-Tcp-backup-20261120-163700.reg
+BEFORE: NLA=1 SecurityLayer=2 MinEncryptionLevel=2
+AFTER:  NLA=0 SecurityLayer=2 MinEncryptionLevel=2
+AllowEncryptionOracle=2
+TermService=Running
+DONE. Ask the other PC to reconnect. Restore with server-restore-nla.ps1

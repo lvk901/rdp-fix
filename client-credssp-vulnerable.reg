@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+; Run this on the CLIENT machine (the one that cannot connect), then REBOOT.
+; Sets CredSSP Encryption Oracle Remediation back to "Vulnerable".
+; If the client is Windows 7 SP1 / Server 2008 R2, install KB4103718 (or KB4103727)
+; first and reboot, otherwise this key will not help.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\CredSSP\Parameters]
+"AllowEncryptionOracle"=dword:00000002
+
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\CredSSP\Parameters]
+"AllowEncryptionOracle"=dword:00000002
